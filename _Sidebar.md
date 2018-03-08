@@ -3,3 +3,4 @@
 * [Overview](Overview)
 * [Lens file](Lens-file)
 * [Lens methods](Lens-methods)
+* [Example calculations](Examples)
