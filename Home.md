@@ -1,5 +1,5 @@
 
-The **isetlens toolbox**  helps us analyze lenses and visualize ray trace calculations.  We calculate fundamental quantities such as point spread functions and the ABCD matrices for multi-element lenses.
+The **isetlens toolbox**  helps us analyze lenses and visualize ray trace calculations.  We calculate fundamental quantities of the multicomponent system including point spread functions, principal points and nodes, and the ABCD matrices for the paraxial approximations.
 
 <p align="center">
 <img src="https://github.com/isetcam/isetlens/wiki/images/dgaussLens.png" width="480"> 
