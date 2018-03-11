@@ -1,10 +1,8 @@
 
 The **isetlens toolbox**  helps us analyze lenses and visualize ray trace calculations.  We calculate fundamental quantities of the multicomponent system including point spread functions, principal points and nodes, and the ABCD matrices for the paraxial approximations.
 
-<p align="center">
-<img src="https://github.com/isetcam/isetlens/wiki/images/dgaussLens.png"> 
-</p>
-![](https://github.com/isetcam/isetlens/wiki/images/dgaussLens.png)
+![Double Gauss - 4 points at different distances](https://github.com/isetcam/isetlens/wiki/images/dgaussLens.png)
+
 This image shows the lens and a sample of the rays (left) as well as the pointspread function (right) for four points at different distances from the lens.  The different distances produce different amounts of defocus.
 
 ## Lens calculations
