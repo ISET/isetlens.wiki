@@ -5,6 +5,12 @@ The **isetlens toolbox**  helps us analyze lenses and visualize ray trace calcul
 <img src="https://github.com/isetcam/isetlens/wiki/images/dgaussLens.png" width="480"> 
 </p>
 
-Work done by Andy Lin, Michael Pieroni, and Brian Wandell
+## Lens calculations
+The repository performs simple lens calculations based on description files used in iset3d and PBRT.  In addition, the functions transform these simple images into isetcam optical images to demonstrate various effects.  Amongst the simple calculations are measurements of point spread functions, longitudinal and transverse chromatic aberration, autofocus, and ABCD matrices for light field calculations. Additional methods are planned.
+
+## Lens data
+The data/lens directory contains a variety lens designs including standard, wide angle, and fish-eye lenses.  The lens data directory also includes representations of focal distance as a function of object distance for each lens.  
+
+Implementation by Andy Lin, Michael Pieroni, and Brian Wandell
 
 
