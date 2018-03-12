@@ -6,7 +6,9 @@ The **isetlens toolbox** analyzes and visualizes ray trace calculations. It calc
 The left image shows an example lens and a sample of rays traced from four points at different distances (not shown).  The right image shows the estimated point spread functions of the four points as an [isetcam](https://github.com/isetcam/isetcam/wiki) irradiance image (right).
 
 ## Calculations
-The lens calculations are based on descriptions of spherical lenses with wavelength dependent indices of refraction; the same format used in [iset3d](https://github.com/isetcam/iset3d/wiki). The isetlens functions transform simple images into optical images (spectral irradiance). The calculations we perform include measurements of point spread functions, longitudinal and transverse chromatic aberration, autofocus, and ABCD matrices for light field calculations. Additional methods (spatial distortion, relative illumination, wavefront error) are planned.
+The lens calculations are based on descriptions of the spherical lens radii, apertures, lens and aperture positions, and wavelength dependent indices of refraction.  The lens description is the same format used in [iset3d](https://github.com/isetcam/iset3d/wiki).  That toolbox uses these lenses to transform scene spectral radiance functions into the spectral irradiance at the sensor. The **isetlens** tools are helpful in providing insight into the lenses.
+
+**isetlens** functions are used to calculate point spread functions, longitudinal and transverse chromatic aberration, autofocus, and ABCD matrices for light field calculations. Additional methods (spatial distortion, relative illumination, wavefront error) are planned.
 
 ## Data files
 The data/lens directory contains a variety lens designs including standard, wide angle, and fish-eye lenses.  The lens data directory also includes representations of focal distance as a function of object distance for each lens.  
