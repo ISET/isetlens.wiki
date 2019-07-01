@@ -1,7 +1,7 @@
 
 The **isetlens toolbox** analyzes and visualizes ray trace calculations. It calculates key performance parameters of multicomponent lens systems, including field height and wavelength-dependent point spread functions, principal points and nodes, and the ABCD matrices for paraxial approximations.  
 
-At this time, only analyses of spherical surfaces are implemented. The lens files analyzed by isetlens are the same ones used for the [iset3d](https://github.com/ISET/isetlens/wiki) rendering.
+At this time, only analyses of spherical surfaces are implemented. The lens files analyzed by isetlens are the same ones used for the [iset3d](https://github.com/ISET/iset3d/wiki) rendering.
 
 ![Double Gauss - 4 points at different distances](https://github.com/isetcam/isetlens/wiki/images/dgaussLens.png)
 
