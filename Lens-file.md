@@ -1,3 +1,16 @@
+PBRT Version 3
+
+* JSON files need describing
+* Methods we used to convert from .dat format to JSON
+* New OMNI lens methods as per Michael Mara
+* Lens decentering and transformations
+* Aspherical lens parameters
+* Microlens examples
+
+***
+Remove the stuff below after a while.
+
+***
 * PBRT V2 described here.
 * For the future (V3) the focal length line will be deleted.  It is not really needed.
 ***
