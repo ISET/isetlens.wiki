@@ -8,6 +8,34 @@ PBRT Version 3
 * Microlens examples
 
 ***
+
+### Microlens stuff
+
+There is a general program called lenstool. This tool does various things (describe here).  We have inserted lenstool into the PBRT docker container (worried whether the latest version is there!).  My concern arises because we are getting this error all the time.  
+
+```
+lenstool: --filmtomicrolens currently must be exactly 0! More complicated algorithms NYI.
+```
+
+Yet, I can see that this was fixed in the repository with the [latest pull requests.](https://github.com/scienstanford/pbrt-v3-spectral/pull/14)
+
+Related isetlens and iset3d functions:
+
+piCameraInsertMicrolens.
+
+Lenstool has various options including **insertmicrolens**.  The parameters for the insertmicrolens option are:
+
+    --xdim <n>             How many microlenses span the X direction. Default: 16
+    --ydim <n>             How many microlenses span the Y direction. Default: 16
+    --filmwidth <n>        Width of target film in mm. Default: 20.0
+    --filmheight <n>       Height of target film in mm. Default: 20.0
+    --filmtolens <n>       Distance from film to back of main lens system (in mm). Default: 50.0
+    --filmtomicrolens <n>  Distance from film to back of microlens. Default: 0.0 
+
+***
+
+
+***
 Remove the stuff below after a while.
 
 ***
