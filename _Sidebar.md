@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Installation](Installation)
 * [Overview](Overview)
-* [Lens file](Lens-file)
+* [Lens tools](Lens-file)
 * [Lens methods](Lens-methods)
 * [Example calculations](Examples)
