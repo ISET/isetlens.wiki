@@ -11,13 +11,18 @@ PBRT Version 3
 
 ### Microlens stuff
 
-There is a general program called lenstool. This tool does various things (describe here).  We have inserted lenstool into the PBRT docker container (worried whether the latest version is there!).  My concern arises because we are getting this error all the time.  
+There are a number of microlens parameters that can be set by placing them in the Camera struct of ISET3D.  We haven't figured out how to get them all there or whether they work.  But we think based on this code in src/cameras/omni.h, we should be able to specify these parameters:
 
 ```
-lenstool: --filmtomicrolens currently must be exactly 0! More complicated algorithms NYI.
+ OmniCamera(const AnimatedTransform &CameraToWorld, Float shutterOpen,
+                    Float shutterClose, Float apertureDiameter, Float filmdistance,
+                    Float focusDistance, bool simpleWeighting, bool noWeighting,
+                    bool caFlag, const std::vector<OmniCamera::LensElementInterface> &lensData, 
+                    const std::vector<OmniCamera::LensElementInterface> &microlensData,
+                    Vector2i microlensDims, const std::vector<Vector2f> & microlensOffsets, 
+                    float microlensSensorOffset, int microlensSimulationRadius, Film *film, const Medium *medium);
 ```
-
-Yet, I can see that this was fixed in the repository with the [latest pull requests.](https://github.com/scienstanford/pbrt-v3-spectral/pull/14)
+The most important one and recent change is microlensSensorOffset.  That used to be specified in lenstool insertmicrolens.  Now it should get specified in the omni camera definition (somehow).
 
 Related isetlens and iset3d functions:
 
@@ -30,7 +35,6 @@ Lenstool has various options including **insertmicrolens**.  The parameters for 
     --filmwidth <n>        Width of target film in mm. Default: 20.0
     --filmheight <n>       Height of target film in mm. Default: 20.0
     --filmtolens <n>       Distance from film to back of main lens system (in mm). Default: 50.0
-    --filmtomicrolens <n>  Distance from film to back of microlens. Default: 0.0 
 
 ***
 
