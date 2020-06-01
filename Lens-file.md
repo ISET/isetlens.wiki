@@ -8,8 +8,11 @@ PBRT Version 3
 * Microlens examples
 
 ***
-
 ### Microlens stuff
+
+* Critical scripts that help understand the microlens calculations are: t_piMicrolens, t_piIntro_microlens
+* Main function:  piCameraInsertMicrolens
+* Docker command:  docker run lenstool insertmicrolens ....
 
 There are a number of microlens parameters that can be set by placing them in the Camera struct of ISET3D.  We haven't figured out how to get them all there or whether they work.  But we think based on this code in src/cameras/omni.h, we should be able to specify these parameters:
 
