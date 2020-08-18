@@ -43,6 +43,8 @@ Lenstool has various options including **insertmicrolens**.  The parameters for 
 
 
 ***
+## Deprecated
+
 Remove the stuff below after a while.
 
 ***
