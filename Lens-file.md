@@ -1,11 +1,11 @@
 PBRT Version 3
 
-* JSON files need describing
-* Methods we used to convert from .dat format to JSON
-* New OMNI lens methods as per Michael Mara
-* Lens decentering and transformations
+* JSON files need more documentation
+* Methods we used to convert from the prior lens.dat format to the more extensive JSON format
+* New OMNI lens methods as per Michael Mara  (lenstool in the Docker container)
+* Parameters for lens decentering and related transformations (build examples)
 * Aspherical lens parameters
-* Microlens examples
+* Microlens examples and piCameraInsertMicrolens
 
 ***
 ### Microlens stuff
