@@ -4,3 +4,5 @@
 * [Lens tools](Lens-file)
 * [Lens methods](Lens-methods)
 * [Example calculations](Examples)
+    * [Diffraction limited](Diffraction-limited)
+    * [Aspherics](Aspherics)
