@@ -5,7 +5,7 @@ The point of the optics directory.  An example of some ray trace and lens illust
 * lens.fileWrite
 
 ## Lens scaling
-More details about lens scaling can be found [here] ((https://github.com/ISET/isetlens/wiki/Lens-scale))
+More details about lens scaling can be found [here] (https://github.com/ISET/isetlens/wiki/Lens-scale)
 * lensC.scale
 
 ## Drawing a lens
