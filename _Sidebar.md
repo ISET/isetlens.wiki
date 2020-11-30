@@ -3,6 +3,7 @@
 * [Overview](Overview)
 * [Lens tools](Lens-file)
 * [Lens methods](Lens-methods)
+    * [Lens scale](Lens-scale)
 * [Example calculations](Examples)
     * [Diffraction limited](Diffraction-limited)
     * [Aspherics](Aspherics)
