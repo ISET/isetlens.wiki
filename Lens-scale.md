@@ -1,1 +1,5 @@
 A lens prescription can be scaled to any desired focal length simply by multiplying all of its dimensions by the same constant. All of the linear aberration measures will then be scaled by the same factor. Note, however, that percent distortionn, chromatic difference of magnification (CDM), the numerical aperture or f number, the aberrations expressed as angular aberrations and any other angular characteristics remain completely unchanged by scaling.
+
+Some related publications about lens design for mobile device:
+[Optical design of the 13 mega-pixels mobile phone camera](https://www.atlantis-press.com/proceedings/icmemtc-16/25852266)
+[Optimization of a mobile phone camera for as-built performance](https://www-spiedigitallibrary-org.stanford.idm.oclc.org/conference-proceedings-of-spie/11482/114820G/Optimization-of-a-mobile-phone-camera-for-as-built-performance/10.1117/12.2568830.full?SSO=1)
