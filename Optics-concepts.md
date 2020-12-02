@@ -16,5 +16,5 @@ Extending light ray #1 from left side and right side, the intersection is on the
 ### Nodal points
 The front and rear nodal points (N1, N2) have the property that a ray aimed at one of them will be refracted by the lens such that it appears to have come from the other, and with the same angle with respect to the optical axis. If the medium on both sides of the optical system is the same (e.g., air), then the front and rear nodal points coincide with the front and rear principal points, respectively. This is the case of image shown above, where air is the common medium on both sizes.
 
-## Focal lengths
+## Effective focal lengths
 Since we defined the Cardinal points, now we can define the focal lengths. Same as the Cardinal points, there are two focal lengths from two sides as well. The front focal length (f1) is defined as the distance between the front focal point and front principal point. The back focal length (f2) is defined as the distance between back focal point and back principal point.
