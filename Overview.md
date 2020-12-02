@@ -11,3 +11,4 @@ Methods for the lenses should be described better.  Not sure what we are doing w
 
 We will simplify the functions (particularly the black box model, bbm, functions).  We will make new lenses for spherical-plano diffraction limited cases.  We will make figures showing ray traces through the lenses.
 
+Some tips for [basic optics concepts](https://github.com/ISET/isetlens/wiki/Optics-concepts)
